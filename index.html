@@ -21,36 +21,40 @@
         .container {
             max-width: 1200px;
             margin: 0 auto;
-            padding: 20px;
+            padding: 15px;
         }
 
         header {
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
             color: white;
-            padding: 80px 20px;
+            padding: 60px 20px;
             text-align: center;
-            margin-bottom: 40px;
+            margin-bottom: 30px;
         }
 
         header h1 {
-            font-size: 3rem;
+            font-size: clamp(2rem, 5vw, 3rem);
             margin-bottom: 10px;
         }
 
         header p {
-            font-size: 1.3rem;
+            font-size: clamp(1rem, 3vw, 1.3rem);
             opacity: 0.9;
+            margin-bottom: 20px;
         }
 
         .links {
             margin-top: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
         }
 
         .links a {
             color: white;
             text-decoration: none;
-            margin: 0 15px;
-            font-size: 1.1rem;
+            font-size: clamp(0.9rem, 2vw, 1.1rem);
             border: 2px solid white;
             padding: 10px 20px;
             border-radius: 5px;
@@ -65,35 +69,35 @@
 
         .section {
             background: white;
-            padding: 40px;
-            margin-bottom: 30px;
+            padding: clamp(20px, 4vw, 40px);
+            margin-bottom: 20px;
             border-radius: 10px;
             box-shadow: 0 2px 10px rgba(0,0,0,0.1);
         }
 
         .section h2 {
             color: #667eea;
-            font-size: 2rem;
+            font-size: clamp(1.5rem, 4vw, 2rem);
             margin-bottom: 20px;
             border-bottom: 3px solid #667eea;
             padding-bottom: 10px;
         }
 
         .about p {
-            font-size: 1.1rem;
+            font-size: clamp(1rem, 2vw, 1.1rem);
             margin-bottom: 15px;
         }
 
         .projects {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-            gap: 30px;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+            gap: 20px;
             margin-top: 30px;
         }
 
         .project-card {
             background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
-            padding: 30px;
+            padding: 25px;
             border-radius: 10px;
             transition: transform 0.3s;
         }
@@ -105,19 +109,20 @@
 
         .project-card h3 {
             color: #333;
-            font-size: 1.5rem;
+            font-size: clamp(1.2rem, 3vw, 1.5rem);
             margin-bottom: 15px;
         }
 
         .project-card p {
             margin-bottom: 15px;
             color: #555;
+            font-size: clamp(0.9rem, 2vw, 1rem);
         }
 
         .tech-stack {
             display: flex;
             flex-wrap: wrap;
-            gap: 10px;
+            gap: 8px;
             margin: 15px 0;
         }
 
@@ -126,22 +131,24 @@
             color: white;
             padding: 5px 12px;
             border-radius: 20px;
-            font-size: 0.85rem;
+            font-size: clamp(0.75rem, 1.5vw, 0.85rem);
         }
 
         .project-links {
             margin-top: 15px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
         }
 
         .project-links a {
             display: inline-block;
-            margin-right: 10px;
             padding: 8px 15px;
             background: #667eea;
             color: white;
             text-decoration: none;
             border-radius: 5px;
-            font-size: 0.9rem;
+            font-size: clamp(0.8rem, 1.5vw, 0.9rem);
             transition: background 0.3s;
         }
 
@@ -151,7 +158,7 @@
 
         .skills-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
             gap: 20px;
             margin-top: 20px;
         }
@@ -159,6 +166,7 @@
         .skill-category h3 {
             color: #667eea;
             margin-bottom: 10px;
+            font-size: clamp(1rem, 2vw, 1.2rem);
         }
 
         .skill-category ul {
@@ -169,6 +177,7 @@
             padding: 5px 0;
             padding-left: 20px;
             position: relative;
+            font-size: clamp(0.9rem, 1.5vw, 1rem);
         }
 
         .skill-category li:before {
@@ -183,10 +192,15 @@
             text-align: center;
         }
 
+        .contact p {
+            font-size: clamp(1rem, 2vw, 1.1rem);
+            margin-bottom: 10px;
+        }
+
         .contact-links {
             display: flex;
             justify-content: center;
-            gap: 20px;
+            gap: 15px;
             margin-top: 20px;
             flex-wrap: wrap;
         }
@@ -194,10 +208,10 @@
         .contact-links a {
             background: #667eea;
             color: white;
-            padding: 15px 30px;
+            padding: 12px 25px;
             text-decoration: none;
             border-radius: 5px;
-            font-size: 1.1rem;
+            font-size: clamp(0.9rem, 2vw, 1.1rem);
             transition: all 0.3s;
         }
 
@@ -208,17 +222,30 @@
 
         footer {
             text-align: center;
-            padding: 30px;
+            padding: 20px;
             color: #777;
+            font-size: clamp(0.8rem, 1.5vw, 1rem);
         }
 
         @media (max-width: 768px) {
-            header h1 {
-                font-size: 2rem;
+            .container {
+                padding: 10px;
             }
-            
+
+            header {
+                padding: 40px 15px;
+            }
+
+            .section {
+                padding: 20px 15px;
+            }
+
             .projects {
-                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+
+            .project-card {
+                padding: 20px;
             }
         }
     </style>
@@ -238,15 +265,15 @@
         <section class="section about">
             <h2>About Me</h2>
             <p>
-                Data Engineer with 2+ years of backend development experience and specialized training in Big Data Solution Architecture. 
-                Expert in building scalable ETL pipelines, cloud data warehouses, and analytics solutions using Python, SQL, and Apache Spark.
+                Data Analyst with 2+ years of backend development experience and specialized training in Big Data Solution Architecture. 
+                Skilled in building data pipelines, performing advanced SQL analytics, and creating interactive dashboards using Python, SQL, and Tableau.
             </p>
             <p>
                 Proven track record of optimizing database performance (+30% speed improvement) and delivering data-driven insights through 
-                automated dashboards. Passionate about transforming raw data into actionable business intelligence.
+                automated reporting systems. Passionate about transforming raw data into actionable business intelligence.
             </p>
             <p>
-                Currently seeking Data Analyst and Analytics Engineer opportunities in Waterloo, Ontario and remote positions.
+                <strong>Seeking Data Analyst and Analytics Engineer opportunities across Canada.</strong>
             </p>
         </section>
 
@@ -356,8 +383,8 @@
 
         <section class="section contact">
             <h2>Let's Connect</h2>
-            <p>I'm actively seeking Data Analyst and Analytics Engineer opportunities.</p>
-            <p>Open to full-time positions in canada or remote roles.</p>
+            <p><strong>I'm actively seeking Data Analyst and Analytics Engineer opportunities across Canada.</strong></p>
+            <p>Open to full-time positions in any Canadian province or remote roles.</p>
             <div class="contact-links">
                 <a href="mailto:jinaldesai24.jd@gmail.com">Email Me</a>
                 <a href="https://www.linkedin.com/in/jinal-desai-7b18a81a1" target="_blank">LinkedIn</a>
@@ -368,8 +395,9 @@
 
     <footer>
         <p>&copy; 2026 Jinal Desai | Data Analyst Portfolio</p>
-        <p>Built and deployed on GitHub Pages</p>
+        <p>Built with and deployed on GitHub Pages</p>
     </footer>
 </body>
 </html>
 
+       
