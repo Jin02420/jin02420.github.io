@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jinal Desai - Data Analyst Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.3rem;
+            opacity: 0.9;
+        }
+
+        .links {
+            margin-top: 20px;
+        }
+
+        .links a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 1.1rem;
+            border: 2px solid white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            display: inline-block;
+            transition: all 0.3s;
+        }
+
+        .links a:hover {
+            background: white;
+            color: #667eea;
+        }
+
+        .section {
+            background: white;
+            padding: 40px;
+            margin-bottom: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .section h2 {
+            color: #667eea;
+            font-size: 2rem;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+
+        .about p {
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .project-card {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 30px;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        .project-card h3 {
+            color: #333;
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+
+        .project-card p {
+            margin-bottom: 15px;
+            color: #555;
+        }
+
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 15px 0;
+        }
+
+        .tech-tag {
+            background: #667eea;
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+        }
+
+        .project-links {
+            margin-top: 15px;
+        }
+
+        .project-links a {
+            display: inline-block;
+            margin-right: 10px;
+            padding: 8px 15px;
+            background: #667eea;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 0.9rem;
+            transition: background 0.3s;
+        }
+
+        .project-links a:hover {
+            background: #764ba2;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .skill-category h3 {
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+
+        .skill-category ul {
+            list-style: none;
+        }
+
+        .skill-category li {
+            padding: 5px 0;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .skill-category li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #667eea;
+            font-weight: bold;
+        }
+
+        .contact {
+            text-align: center;
+        }
+
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        .contact-links a {
+            background: #667eea;
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 1.1rem;
+            transition: all 0.3s;
+        }
+
+        .contact-links a:hover {
+            background: #764ba2;
+            transform: scale(1.05);
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #777;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            
+            .projects {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Jinal Desai</h1>
+        <p>Data Analyst | Python | SQL | Tableau</p>
+        <div class="links">
+            <a href="https://github.com/Jin02420" target="_blank">GitHub</a>
+            <a href="https://public.tableau.com/app/profile/jinal.desai" target="_blank">Tableau Public</a>
+            <a href="https://www.linkedin.com/in/yourprofile" target="_blank">LinkedIn</a>
+        </div>
+    </header>
+
+    <div class="container">
+        <section class="section about">
+            <h2>About Me</h2>
+            <p>
+                Data Engineer with 2+ years of backend development experience and specialized training in Big Data Solution Architecture. 
+                Expert in building scalable ETL pipelines, cloud data warehouses, and analytics solutions using Python, SQL, and Apache Spark.
+            </p>
+            <p>
+                Proven track record of optimizing database performance (+30% speed improvement) and delivering data-driven insights through 
+                automated dashboards. Passionate about transforming raw data into actionable business intelligence.
+            </p>
+            <p>
+                Currently seeking Data Analyst and Analytics Engineer opportunities in Waterloo, Ontario and remote positions.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>Portfolio Projects</h2>
+            <div class="projects">
+                <div class="project-card">
+                    <h3>🛒 Retail Sales Analytics Pipeline</h3>
+                    <p>
+                        End-to-end data analytics pipeline processing 475,000+ retail transactions, analyzing $322.9M in revenue with automated ETL, 
+                        advanced SQL analytics, and interactive dashboards.
+                    </p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">SQL</span>
+                        <span class="tech-tag">Pandas</span>
+                        <span class="tech-tag">SQLite</span>
+                        <span class="tech-tag">Plotly.js</span>
+                    </div>
+                    <p><strong>Key Achievement:</strong> Reduced query time by 40% with optimized database indexes</p>
+                    <div class="project-links">
+                        <a href="https://jin02420.github.io/retail-sales-analytics/" target="_blank">Live Demo</a>
+                        <a href="https://github.com/Jin02420/retail-sales-analytics" target="_blank">GitHub</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <h3>📊 Excel Sales Dashboard Automation</h3>
+                    <p>
+                        Python automation tool that transforms manual Excel reporting from 4 hours to 5 minutes (95% time savings), 
+                        featuring automated chart generation, email distribution, and professional formatting.
+                    </p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Pandas</span>
+                        <span class="tech-tag">Openpyxl</span>
+                        <span class="tech-tag">SMTP</span>
+                    </div>
+                    <p><strong>Key Achievement:</strong> Automated 10,000+ record processing with zero manual intervention</p>
+                    <div class="project-links">
+                        <a href="https://github.com/Jin02420/excel-sales-automation" target="_blank">GitHub</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <h3>💼 Job Market Analysis Dashboard</h3>
+                    <p>
+                        Live job market analysis combining RemoteOK API data with interactive Tableau dashboard, 
+                        analyzing 94 data analyst positions to identify top skills and salary trends.
+                    </p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">APIs</span>
+                        <span class="tech-tag">Tableau</span>
+                        <span class="tech-tag">Web Scraping</span>
+                    </div>
+                    <p><strong>Key Insight:</strong> SQL, Python, and Tableau are top 3 required skills (40+ jobs each)</p>
+                    <div class="project-links">
+                        <a href="https://public.tableau.com/app/profile/jinal.desai/viz/DataAnalystJobMarketAnalysis2024/JobMarketDashboard" target="_blank">Live Dashboard</a>
+                        <a href="https://github.com/Jin02420/job-market-analysis" target="_blank">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Programming & Analytics</h3>
+                    <ul>
+                        <li>Python (Pandas, NumPy, Matplotlib)</li>
+                        <li>SQL (MySQL, PostgreSQL, SQLite)</li>
+                        <li>R & Statistical Analysis</li>
+                        <li>JavaScript (Node.js, Express.js)</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Data Engineering</h3>
+                    <ul>
+                        <li>Apache Spark & Kafka</li>
+                        <li>ETL Pipeline Design</li>
+                        <li>Data Warehousing</li>
+                        <li>Database Optimization</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Visualization & BI</h3>
+                    <ul>
+                        <li>Tableau & Power BI</li>
+                        <li>Dashboard Development</li>
+                        <li>Data Storytelling</li>
+                        <li>Excel (Advanced)</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Cloud & Tools</h3>
+                    <ul>
+                        <li>Snowflake & BigQuery</li>
+                        <li>AWS & Azure</li>
+                        <li>Git & GitHub</li>
+                        <li>Jupyter Notebooks</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section contact">
+            <h2>Let's Connect</h2>
+            <p>I'm actively seeking Data Analyst and Analytics Engineer opportunities.</p>
+            <p>Open to full-time positions in canada or remote roles.</p>
+            <div class="contact-links">
+                <a href="mailto:jinaldesai24.jd@gmail.com">Email Me</a>
+                <a href="https://www.linkedin.com/in/jinal-desai-7b18a81a1" target="_blank">LinkedIn</a>
+                <a href="https://github.com/Jin02420" target="_blank">GitHub</a>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Jinal Desai | Data Analyst Portfolio</p>
+        <p>Built and deployed on GitHub Pages</p>
+    </footer>
+</body>
+</html>
